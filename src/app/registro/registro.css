@@ -1,0 +1,40 @@
+div {
+  margin: 50px;
+}
+
+h1 {
+  color: #333;
+}
+
+h2 {
+  color: green;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+}
+
+input {
+  width: 300px;
+  padding: 5px;
+  margin-top: 5px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+p {
+  color: red;
+  font-size: 12px;
+}

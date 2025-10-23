@@ -1,0 +1,20 @@
+<div>
+  <div *ngIf="!submitted">
+    <h1>Registro</h1>
+    
+    <label>Nombre:</label>
+    <input type="text" [(ngModel)]="nombre">
+    <p *ngIf="errors.nombre">{{ errors.nombre }}</p>
+
+    <label>Correo:</label>
+    <input type="email" [(ngModel)]="correo">
+    <p *ngIf="errors.correo">{{ errors.correo }}</p>
+
+    <button (click)="onSubmit()">Enviar</button>
+  </div>
+
+  <div *ngIf="submitted">
+    <h2>Hola {{ nombre }}, gracias por registrarte</h2>
+    <button (click)="reset()">Nuevo registro</button>
+  </div>
+</div>
